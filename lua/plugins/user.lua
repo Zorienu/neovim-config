@@ -94,6 +94,7 @@ return {
             local cmds = {
               {
                 title = "Notifications",
+                -- Need to install the "notify" extension: `gh extension install meiji163/gh-notify`
                 cmd = "gh notify -s -a -n5",
                 action = function()
                   vim.ui.open("https://github.com/notifications")
