@@ -109,12 +109,12 @@ return {
               {
                 icon = " ",
                 title = "Open PRs",
-                cmd = "gh pr list -L 3",
+                cmd = "gh pr list -L 7 -A \"@me\"",
                 key = "P",
                 action = function()
                   vim.fn.jobstart("gh pr list --web", { detach = true })
                 end,
-                height = 7,
+                height = 10,
               },
               {
                 icon = " ",
