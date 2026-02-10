@@ -80,6 +80,9 @@ return {
         -- setting a mapping to false will disable it
         -- ["<C-S>"] = false,
       },
+      v = {
+        ["<Leader>fc"] = { function() require('snacks').picker.grep_word() end, desc = "Find visual selection" }
+      }
     },
   },
 }
