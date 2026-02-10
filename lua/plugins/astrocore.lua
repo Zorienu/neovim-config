@@ -79,6 +79,9 @@ return {
 
         -- setting a mapping to false will disable it
         -- ["<C-S>"] = false,
+        ["<Leader>fr"] = { function() require('snacks').picker.lsp_references() end, desc = "Find LSP references" },
+        ["<Leader>fR"] = { function() require('snacks').picker.registers() end, desc = "Find registers" },
+        ["<Leader>fg"] = { function() require('live_grep').setup() end, desc = "Multi grep" }
       },
       v = {
         ["<Leader>fc"] = { function() require('snacks').picker.grep_word() end, desc = "Find visual selection" }
