@@ -32,7 +32,8 @@ return {
         -- disable lua_ls formatting capability if you want to use StyLua to format your lua code
         -- "lua_ls",
         "tsserver",
-        "ts_ls"
+        "ts_ls",
+        "vtsls"
       },
       timeout_ms = 1000, -- default format timeout
       -- filter = function(client) -- fully override the default formatting function
